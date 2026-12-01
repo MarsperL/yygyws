@@ -1,12 +1,26 @@
 {
   "statistical_data": {
     "friends_num": 37,
-    "active_num": 28,
-    "error_num": 9,
-    "article_num": 140,
-    "last_updated_time": "2026-11-30 15:27:34"
+    "active_num": 29,
+    "error_num": 8,
+    "article_num": 145,
+    "last_updated_time": "2026-12-01 09:34:22"
   },
   "article_data": [
+    {
+      "title": "昨天我过生日",
+      "created": "2026-11-30 23:14",
+      "link": "https://www.skyue.com/26113023.html",
+      "author": "拾月",
+      "avatar": "https://www.skyue.com/favicon.ico"
+    },
+    {
+      "title": "警惕“房产兼并”引发“大业主”垄断小区治理现象",
+      "created": "2026-11-30 10:00",
+      "link": "https://lawtee.com/article/major-owner-monopoly/",
+      "author": "海若博客",
+      "avatar": "https://hyruo.com/links/avatar.jpg"
+    },
     {
       "title": "Agent 时代的编程语言",
       "created": "2026-11-27 08:00",
@@ -141,13 +155,6 @@
       "avatar": "https://hyruo.com/links/avatar.jpg"
     },
     {
-      "title": "“曾国藩”变“曾氏”，曾国藩这名字以后还能用吗",
-      "created": "2026-11-11 09:00",
-      "link": "https://lawtee.com/article/zeng-guofan-or-zengshi/",
-      "author": "海若博客",
-      "avatar": "https://hyruo.com/links/avatar.jpg"
-    },
-    {
       "title": "差2个月满10年，谈协商解除，算错了3处帐",
       "created": "2026-11-10 22:02",
       "link": "https://4311346.com/post/2026/1110-layoffs.html",
@@ -218,13 +225,6 @@
       "avatar": "https://youpai.roccoshi.top/avatar.jpg"
     },
     {
-      "title": "2026年第44周",
-      "created": "2026-11-01 18:33",
-      "link": "https://www.skyue.com/26110118.html",
-      "author": "拾月",
-      "avatar": "https://www.skyue.com/favicon.ico"
-    },
-    {
       "title": "个人主页 hutu.si 上线",
       "created": "2026-10-25 08:00",
       "link": "https://hutusi.com/flows/2026/10/25/",
@@ -246,6 +246,27 @@
       "avatar": "https://4311346.com/favicon.ico"
     },
     {
+      "title": "DeepSeek 崩上热搜：当 AI 暂时不可用，你的工作还能继续吗？",
+      "created": "2026-10-15 13:23",
+      "link": "https://www.qiuyl.com/itzixun/648",
+      "author": "秋意零",
+      "avatar": "https://blog.images.qiuyl.com/blog_images/202405011445120.png"
+    },
+    {
+      "title": "新增一员猛将！！",
+      "created": "2026-10-14 22:57",
+      "link": "https://www.qiuyl.com/xueyw/647",
+      "author": "秋意零",
+      "avatar": "https://blog.images.qiuyl.com/blog_images/202405011445120.png"
+    },
+    {
+      "title": "新功能上线，快来看看吧，有惊喜呀~",
+      "created": "2026-09-18 19:59",
+      "link": "https://www.qiuyl.com/xueyw/645",
+      "author": "秋意零",
+      "avatar": "https://blog.images.qiuyl.com/blog_images/202405011445120.png"
+    },
+    {
       "title": "近期开发的四个开源项目",
       "created": "2026-09-09 02:12",
       "link": "https://blog.liushen.fun/posts/6a6de263/",
@@ -253,11 +274,25 @@
       "avatar": "https://blog.liushen.fun/info/avatar.ico"
     },
     {
+      "title": "招聘啦，加入真成运维，一起探索 AI~",
+      "created": "2026-09-07 16:20",
+      "link": "https://www.qiuyl.com/life/zhanzhang-dongtai/643",
+      "author": "秋意零",
+      "avatar": "https://blog.images.qiuyl.com/blog_images/202405011445120.png"
+    },
+    {
       "title": "AI Naive: 用 AI 做“无用之用”的独立软件作品集",
       "created": "2026-08-30 08:00",
       "link": "https://hutusi.com/flows/2026/08/30/",
       "author": "胡涂说",
       "avatar": "https://hutusi.com/assets/favicon-32x32.png"
+    },
+    {
+      "title": "AI 开发，使用 Codex+DeepSeek‑V4 完整实操（附带成果展示）",
+      "created": "2026-08-20 21:29",
+      "link": "https://www.qiuyl.com/ai/639",
+      "author": "秋意零",
+      "avatar": "https://blog.images.qiuyl.com/blog_images/202405011445120.png"
     },
     {
       "title": "与牛牛的碎碎念之趁机荐书《平面国》",
